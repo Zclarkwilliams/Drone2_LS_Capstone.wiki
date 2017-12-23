@@ -12,6 +12,7 @@
 
 [SparkFun 9DoF IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284) <br>
 [HiLetgo GY-80 9-Axis BMP085](https://www.amazon.com/HiLetgo-Nine-Axis-Accelerometer-Three-Axis-Atmospheric/dp/B01N6GR2V8) <br>
+[SPT50 Sub-Micro Pan & Tilt Kit](https://www.servocity.com/spt50) <br>
 
 
 
@@ -20,3 +21,6 @@
 
 #### Lattice Boards Tutorials <br>
 [Lattice MachXO2 FPGA Tutorial: Diamond and Reveal Basics](https://www.youtube.com/watch?v=SmdEP_ZsBgM) <br>
+
+#### Hardware We Already Have <br>
+[G-MOUSE BS-280 GPS Module](http://www.goodluckbuy.com/g-mouse-bestar-bs-280-gps-module-integrated-active-antenna-for-rc-airplanes.html) <br>
