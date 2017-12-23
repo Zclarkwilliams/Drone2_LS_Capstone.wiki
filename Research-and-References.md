@@ -8,5 +8,15 @@
 
 [Arduino Example](http://howtomechatronics.com/how-it-works/electrical-engineering/mems-accelerometer-gyrocope-magnetometer-arduino/) <br>
 
+#### Interesting Hardware <br>
+
+[SparkFun 9DoF IMU Breakout - LSM9DS1](https://www.sparkfun.com/products/13284) <br>
+[HiLetgo GY-80 9-Axis BMP085](https://www.amazon.com/HiLetgo-Nine-Axis-Accelerometer-Three-Axis-Atmospheric/dp/B01N6GR2V8) <br>
+
+
+
 #### Lattice MachX03 Resources <br>
 [Purchase Link](http://www.latticestore.com/products/tabid/417/categoryid/59/productid/25000/searchid/1/default.aspx?searchvalue=xo3*) <br>
+
+#### Lattice Boards Tutorials <br>
+[Lattice MachXO2 FPGA Tutorial: Diamond and Reveal Basics](https://www.youtube.com/watch?v=SmdEP_ZsBgM) <br>
