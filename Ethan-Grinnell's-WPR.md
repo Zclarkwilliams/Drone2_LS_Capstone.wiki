@@ -44,8 +44,7 @@ Researching arduipilot.org code. Their Inertial Control algorithm takes angles, 
 
 The "Cheerson CX-20 Open Source" version uses this code. The banggood.com website also includes default parameters for the arduipilot code at: http://imgmgr.banggood.com/images/upload/2015/05/%E5%BC%80%E6%BA%902014.param
 
-
-#NOTE: 2014-3-19 13:40:40 Frame : 
+`//#NOTE: 2014-3-19 13:40:40 Frame : 
 ACRO_BAL_PITCH,1
 ACRO_BAL_ROLL,1
 ACRO_RP_P,4.5
@@ -334,7 +333,7 @@ WPNAV_LOIT_SPEED,500
 WPNAV_RADIUS,200
 WPNAV_SPEED,500
 WPNAV_SPEED_DN,150
-WPNAV_SPEED_UP,250
+WPNAV_SPEED_UP,250`
 
 From this we can see that all STB (Stabilization) PID groups have only P terms non-zero. The rest have I and D terms at 0. From this we can deduce that our stability control algorithm should also include only P terms.
 
@@ -1913,7 +1912,7 @@ void AP_MotorsMatrix::setup_motors(motor_frame_class frame_class, motor_frame_ty
 	b) Added two sets of pins for the camera turret rotation and elevation, whether we decide to use it or not. The turret PWM in is mapped directly to the PWM output. At a later date it could be run through a stabilization algorithm so that the turrent is servo stabilized by the Gyro/Accelerometers
 	c) Most of the outputs are grouped so that each PWM has a signal, 5V, and GND. Turret elevation input doesn't have a GND at that location, need to wire in GND to the pin. all of the 5V pins need external power. The FPGA cannot provide enough current for the motor ESC's
 
-pitch_pwm B5 
+`pitch_pwm B5 
 roll_pwm E6 
 yaw_pwm E8 
 throttle_pwm A5 
@@ -1942,8 +1941,7 @@ LED4 -> LatticeName LED3 L12
 LED5 -> LatticeName LED4 K11
 LED6 -> LatticeName LED5 L13
 LED7 -> LatticeName LED6 N15
-LED8 -> LatticeName LED7 P16
-
+LED8 -> LatticeName LED7 P16`
 
 2. Changed LED # to match breakout board, LED1 becomes LED0, LED2 becomes LED1 and so on.
 3. LEDs are now a bus of 8 bits instead of 8 individual signals
