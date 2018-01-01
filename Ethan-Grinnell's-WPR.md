@@ -1,4 +1,4 @@
--12/23/2017
+# 12/23/2017
 
 4-axis PID controller in Verilog and C http://www.controlsystemslab.com/doc/b4/servosim.pdf
 DC motor speed control PID http://controlsystemslab.com/dc-motor-speed-control-part-ii-pid-feedback/
@@ -35,16 +35,18 @@ http://www.latticesemi.com/en/Products/DesignSoftwareAndIP/IntellectualProperty/
 Thoughts:
 1) Maybe use the onboard PLL to control the PWM signals to the servos. The input to the PLL would be a scaled and converted measurement in some sort of PWM duty cycle units
 
--12/24/2017:
+#12/24/2017:
 Worked on documentation for control system - Uploaded to GIT
 
 
--12/30/2018:
+# 12/30/2018:
 Researching arduipilot.org code. Their Inertial Control algorithm takes angles, converts to motor accelerations, which then goes to the PWM converter and out to servos
 
 The "Cheerson CX-20 Open Source" version uses this code. The banggood.com website also includes default parameters for the arduipilot code at: http://imgmgr.banggood.com/images/upload/2015/05/%E5%BC%80%E6%BA%902014.param
 
-`//#NOTE: 2014-3-19 13:40:40 Frame : 
+
+```
+NOTE: 2014-3-19 13:40:40 Frame
 ACRO_BAL_PITCH,1
 ACRO_BAL_ROLL,1
 ACRO_RP_P,4.5
@@ -333,7 +335,8 @@ WPNAV_LOIT_SPEED,500
 WPNAV_RADIUS,200
 WPNAV_SPEED,500
 WPNAV_SPEED_DN,150
-WPNAV_SPEED_UP,250`
+WPNAV_SPEED_UP,250
+```
 
 From this we can see that all STB (Stabilization) PID groups have only P terms non-zero. The rest have I and D terms at 0. From this we can deduce that our stability control algorithm should also include only P terms.
 
@@ -342,9 +345,9 @@ Complete Ardupilot parameter list http://ardupilot.org/copter/docs/parameters.ht
 
 In AP_InertialSensor.cpp:
 Quadcopter intertial sensor filtering defaults:
-#define DEFAULT_GYRO_FILTER  20
-#define DEFAULT_ACCEL_FILTER 20
-#define DEFAULT_STILL_THRESH 2.5f
+ define DEFAULT_GYRO_FILTER  20
+ define DEFAULT_ACCEL_FILTER 20
+ define DEFAULT_STILL_THRESH 2.5f
 
 Gyros are initialized with a maximum delta T value to prevent "causing divergence of state estimators"
     _sample_period_usec = 1000*1000UL / _sample_rate;
@@ -481,9 +484,9 @@ void AP_InertialSensor_Backend::_update_sensor_rate(uint16_t &count, uint32_t &s
         count++;
         if (now - start_us > 1000000UL) {
             float observed_rate_hz = count * 1.0e6 / (now - start_us);
-#if SENSOR_RATE_DEBUG
+ if SENSOR_RATE_DEBUG
             printf("RATE: %.1f should be %.1f\n", observed_rate_hz, rate_hz);
-#endif
+ endif
             float filter_constant = 0.98;
             float upper_limit = 1.05;
             float lower_limit = 0.95;
@@ -713,7 +716,7 @@ void AP_InertialSensor_Backend::_publish_temperature(uint8_t instance, float tem
     }
 }
 
-############### Important ########################
+                Important                         
 MPU6xxx Initialization: MPU6500 MPU6050 MPU9250
 AP_InertialSensor_Invensense.cpp
 
@@ -922,7 +925,7 @@ bool AP_InertialSensor_Invensense::_hardware_init(void)
     
     return true;
 }
-############### /Important ########################
+                /Important                         
 
 
 /*
@@ -945,9 +948,9 @@ bool AP_InertialSensor_Invensense::_accumulate(uint8_t *samples, uint8_t n_sampl
         Vector3f accel, gyro;
         bool fsync_set = false;
 
-#if INVENSENSE_EXT_SYNC_ENABLE
+ if INVENSENSE_EXT_SYNC_ENABLE
         fsync_set = (int16_val(data, 2) & 1U) != 0;
-#endif
+ endif
         
         accel = Vector3f(int16_val(data, 1),
                          int16_val(data, 0),
@@ -986,12 +989,12 @@ void AP_InertialSensor_Invensense::_set_filter_register(void)
 {
     uint8_t config;
 
-#if INVENSENSE_EXT_SYNC_ENABLE
+ if INVENSENSE_EXT_SYNC_ENABLE
     // add in EXT_SYNC bit if enabled
     config = (MPUREG_CONFIG_EXT_SYNC_AZ << MPUREG_CONFIG_EXT_SYNC_SHIFT);
-#else
+ else
     config = 0;
-#endif
+ endif
 
     if (enable_fast_sampling(_accel_instance)) {
         _fast_sampling = (_mpu_type != Invensense_MPU6000 && _dev->bus_type() == AP_HAL::Device::BUS_TYPE_SPI);
@@ -1247,9 +1250,9 @@ bool AP_InertialSensor_Invensense::_accumulate(uint8_t *samples, uint8_t n_sampl
         Vector3f accel, gyro;
         bool fsync_set = false;
 
-#if INVENSENSE_EXT_SYNC_ENABLE
+ if INVENSENSE_EXT_SYNC_ENABLE
         fsync_set = (int16_val(data, 2) & 1U) != 0;
-#endif
+ endif
         
         accel = Vector3f(int16_val(data, 1),
                          int16_val(data, 0),
@@ -1280,7 +1283,7 @@ bool AP_InertialSensor_Invensense::_accumulate(uint8_t *samples, uint8_t n_sampl
     return true;
 }
 
-## PWM Stuff ###
+   PWM Stuff    
 
 const AP_Param::GroupInfo SRV_Channel::var_info[] = {
     // @Param: MIN
@@ -1368,7 +1371,7 @@ void SRV_Channel::calc_pwm(int16_t output_scaled)
 }
 
 
-### Filtering in libraries/Filter/... ###
+    Filtering in libraries/Filter/...    
 
 
 AP_MotorsMulticopter.cpp for RPM, throttle, battery -> motor output, etc... calculations
@@ -1762,10 +1765,10 @@ void AP_MotorsMatrix::output_armed_stabilizing()
     //      2. the higher of:
     //            a) the pilot's throttle input
     //            b) the point _throttle_rpy_mix between the pilot's input throttle and hover-throttle
-    //      Situation #2 ensure we never increase the throttle above hover throttle unless the pilot has commanded this.
-    //      Situation #2b allows us to raise the throttle above what the pilot commanded but not so far that it would actually cause the copter to rise.
-    //      We will choose #1 (the best throttle for yaw control) if that means reducing throttle to the motors (i.e. we favor reducing throttle *because* it provides better yaw control)
-    //      We will choose #2 (a mix of pilot and hover throttle) only when the throttle is quite low.  We favor reducing throttle instead of better yaw control because the pilot has commanded it
+    //      Situation  2 ensure we never increase the throttle above hover throttle unless the pilot has commanded this.
+    //      Situation  2b allows us to raise the throttle above what the pilot commanded but not so far that it would actually cause the copter to rise.
+    //      We will choose  1 (the best throttle for yaw control) if that means reducing throttle to the motors (i.e. we favor reducing throttle *because* it provides better yaw control)
+    //      We will choose  2 (a mix of pilot and hover throttle) only when the throttle is quite low.  We favor reducing throttle instead of better yaw control because the pilot has commanded it
 
     // calculate amount of yaw we can fit into the throttle range
     // this is always equal to or less than the requested yaw from the pilot or rate controller
@@ -1892,30 +1895,26 @@ void AP_MotorsMatrix::setup_motors(motor_frame_class frame_class, motor_frame_ty
                     add_motor(AP_MOTORS_MOT_4,  135, AP_MOTORS_MATRIX_YAW_FACTOR_CW,  2);
                     success = true;
                     break;
-....
 
 
-#########################################################
-### Super important: APM_Control Read TuningGuide.txt####
-#########################################################
+                                                         
+    Super important: APM_Control Read TuningGuide.txt    
+                                                         
 
 
--12/31/2017:
+# 12/31/2017:
+```
 1. Copied code from previous team, mapped pins to MachX03FL board.
 	a) J3 is all of the inputs and J4 is all of the outputs.
 	b) Added two sets of pins for the camera turret rotation and elevation, whether we decide to use it or not. The turret PWM in is mapped directly to the PWM output. At a later date it could be run through a stabilization algorithm so that the turrent is servo stabilized by the Gyro/Accelerometers
 	c) Most of the outputs are grouped so that each PWM has a signal, 5V, and GND. Turret elevation input doesn't have a GND at that location, need to wire in GND to the pin. all of the 5V pins need external power. The FPGA cannot provide enough current for the motor ESC's
+```
 
-12/31/2017:
-1. Copied code from previous team, mapped pins to MachX03FL board.
-	a) J3 is all of the inputs and J4 is all of the outputs.
-	b) Added two sets of pins for the camera turret rotation and elevation, whether we decide to use it or not. The turret PWM in is mapped directly to the PWM output. At a later date it could be run through a stabilization algorithm so that the turrent is servo stabilized by the Gyro/Accelerometers
-	c) Most of the outputs are grouped so that each PWM has a signal, 5V, and GND. Turret elevation input doesn't have a GND at that location, need to wire in GND to the pin. all of the 5V pins need external power. The FPGA cannot provide enough current for the motor ESC's
-
-`pitch_pwm B5 
+```
+pitch_pwm B5
 roll_pwm E6 
 yaw_pwm E8 
-throttle_pwm A5 
+throttle_pwm A5
 switch_pwm C4 
 turret_rot_pwm_in  E9 
 turret_elev_pwm_in B12
@@ -1941,10 +1940,12 @@ LED4 -> LatticeName LED3 L12
 LED5 -> LatticeName LED4 K11
 LED6 -> LatticeName LED5 L13
 LED7 -> LatticeName LED6 N15
-LED8 -> LatticeName LED7 P16`
-
-2. Changed LED # to match breakout board, LED1 becomes LED0, LED2 becomes LED1 and so on.
+LED8 -> LatticeName LED7 P16
+```
+```
+2. Changed LED   to match breakout board, LED1 becomes LED0, LED2 becomes LED1 and so on.
 3. LEDs are now a bus of 8 bits instead of 8 individual signals
 4. The LED output is now inverted. LEDs on this board are driven by negative logic. I'm not certain if the last team knew that. The value inversion is a single line that can be removed if needed.
 5. Replaced repeating additions of the same value with multiplication i.e. y+x+x+x = y+3x
 6. Swapped the order of all lines in reciever_offset_generators.v so that it reads Motor 1, Motor 2, Motor 3, Motor 4 all of the time. The previous team had frustrating sequences like: M1, M2, M4, M3. Inconcistency is so frustrating to me, I find that it leads to a lot of mistakes.
+```
