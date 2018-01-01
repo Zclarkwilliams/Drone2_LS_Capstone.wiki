@@ -1902,13 +1902,14 @@ void AP_MotorsMatrix::setup_motors(motor_frame_class frame_class, motor_frame_ty
                                                          
 
 
-# 12/31/2017:
-```
-1. Copied code from previous team, mapped pins to MachX03FL board.
-	a) J3 is all of the inputs and J4 is all of the outputs.
-	b) Added two sets of pins for the camera turret rotation and elevation, whether we decide to use it or not. The turret PWM in is mapped directly to the PWM output. At a later date it could be run through a stabilization algorithm so that the turrent is servo stabilized by the Gyro/Accelerometers
-	c) Most of the outputs are grouped so that each PWM has a signal, 5V, and GND. Turret elevation input doesn't have a GND at that location, need to wire in GND to the pin. all of the 5V pins need external power. The FPGA cannot provide enough current for the motor ESC's
-```
+# 12/31/2017
+
+
+> 1. Copied code from previous team, mapped pins to MachX03FL board.
+> 1.1 J3 is all of the inputs and J4 is all of the outputs.
+> 1.2 Added two sets of pins for the camera turret rotation and elevation, whether we decide to use it or not. The turret PWM in is mapped directly to the PWM output. At a later date it could be run through a stabilization algorithm so that the turrent is servo stabilized by the Gyro/Accelerometers
+> 1.3 Most of the outputs are grouped so that each PWM has a signal, 5V, and GND. Turret elevation input doesn't have a GND at that location, need to wire in GND to the pin. all of the 5V pins need external power. The FPGA cannot provide enough current for the motor ESC's
+
 
 ```
 pitch_pwm B5
@@ -1942,10 +1943,9 @@ LED6 -> LatticeName LED5 L13
 LED7 -> LatticeName LED6 N15
 LED8 -> LatticeName LED7 P16
 ```
-```
-2. Changed LED   to match breakout board, LED1 becomes LED0, LED2 becomes LED1 and so on.
-3. LEDs are now a bus of 8 bits instead of 8 individual signals
-4. The LED output is now inverted. LEDs on this board are driven by negative logic. I'm not certain if the last team knew that. The value inversion is a single line that can be removed if needed.
-5. Replaced repeating additions of the same value with multiplication i.e. y+x+x+x = y+3x
-6. Swapped the order of all lines in reciever_offset_generators.v so that it reads Motor 1, Motor 2, Motor 3, Motor 4 all of the time. The previous team had frustrating sequences like: M1, M2, M4, M3. Inconcistency is so frustrating to me, I find that it leads to a lot of mistakes.
-```
+
+> 2. Changed LED   to match breakout board, LED1 becomes LED0, LED2 becomes LED1 and so on.
+> 3. LEDs are now a bus of 8 bits instead of 8 individual signals
+> 4. The LED output is now inverted. LEDs on this board are driven by negative logic. This way no imput still lights the LEDs. The value inversion is a single line that can be removed if needed.
+> 5. Replaced repeating additions of the same value with multiplication i.e. y+x+x+x = y+3x
+> 6. Swapped the order of all lines in reciever_offset_generators.v so that it reads Motor 1, Motor 2, Motor 3, Motor  4 all of the time. The previous team had frustrating sequences like: M1, M2, M4, M3. Inconcistency is so frustrating to me, I find that it leads to a lot of mistakes.
