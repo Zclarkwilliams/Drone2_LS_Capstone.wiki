@@ -1,4 +1,4 @@
-### Monday 1//1/2018
+### Monday 1/1/2018
 
 1.  Research Platform <p>
     a.  Receiver Characteristics  (Zack) <p>
