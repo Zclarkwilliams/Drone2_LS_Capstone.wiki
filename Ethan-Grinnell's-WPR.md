@@ -107,9 +107,13 @@ LED8 -> LatticeName LED7 P16
 The replacement MachX03FL boards are being shipped and will arrive on Wednesday 1/10/18
 
 I found a few good URLs for PID control and programming of the ESC's that are on our drone already:
+
 [BLHeli firmware Programming for MFL1218 ESC](https://www.youtube.com/watch?v=EACa18e8kzU)
+
 [Programming ESC - BLHeli Tutorial](http://www.olliw.eu/2012/owsilprog-tutorials/)
+
 [Anternate firware for MFL1218](https://saturn.ffzg.hr/rot13/index.cgi?action=display_html;page_name=mfl1218)
+
 
 [Simple PID Control C-Code](https://www.embedded.com/design/prototyping-and-development/4211211/PID-without-a-PhD)
 ```Listing 1: PID controller code
