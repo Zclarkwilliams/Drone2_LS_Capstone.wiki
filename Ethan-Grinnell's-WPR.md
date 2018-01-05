@@ -35,7 +35,7 @@ http://www.latticesemi.com/en/Products/DesignSoftwareAndIP/IntellectualProperty/
 Thoughts:
 1) Maybe use the onboard PLL to control the PWM signals to the servos. The input to the PLL would be a scaled and converted measurement in some sort of PWM duty cycle units
 
-#12/24/2017:
+# 12/24/2017:
 Worked on documentation for control system - Uploaded to GIT
 
 
