@@ -111,7 +111,6 @@ I found a few good URLs for PID control and programming of the ESC's that are on
 [Programming ESC - BLHeli Tutorial](http://www.olliw.eu/2012/owsilprog-tutorials/)
 [Anternate firware for MFL1218](https://saturn.ffzg.hr/rot13/index.cgi?action=display_html;page_name=mfl1218)
 
-![ArduiPilot PID Control Algorithm](https://discuss.ardupilot.org/uploads/default/original/2X/a/ade0cf9d0e025ee79bc580915fccc2a42246c5cf.png)
 [Simple PID Control C-Code](https://www.embedded.com/design/prototyping-and-development/4211211/PID-without-a-PhD)
 ```Listing 1: PID controller code
 
@@ -140,6 +139,9 @@ double UpdatePID(SPid * pid, double error, double position)
   dTerm = pid->dGain * (position - pid->dState);
   pid->dState = position;
   return pTerm + iTerm - dTerm;
-}```
-
+}
+```
+ArduiPilot PID Control Diagram:
+![ArduiPilot PID Control Algorithm](https://discuss.ardupilot.org/uploads/default/original/2X/a/ade0cf9d0e025ee79bc580915fccc2a42246c5cf.png)
+Source: https://discuss.ardupilot.org/t/technique-to-expand-roll-and-pitch-rate-pid-gains-without-instabilities/12982/21
 
