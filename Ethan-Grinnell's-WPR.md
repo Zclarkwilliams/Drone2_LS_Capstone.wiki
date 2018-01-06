@@ -154,8 +154,7 @@ Ordered a few parts to tinker with from Mouser. These don't have to be the final
 1) Altitude/Pressure Sensor Breakout - MPL3115A2 https://www.sparkfun.com/products/11084
 
 2) SparkFun IMU Breakout - MPU-9250 9-Axis Gyro/Accel/Mag https://www.sparkfun.com/products/13762
-
-    http://www.mouser.com/ds/2/813/MPU9250REV1.0-1022848.pdf
+   http://www.mouser.com/ds/2/813/MPU9250REV1.0-1022848.pdf
 
 3) BOSCH BNO055 9-Axis Gyro/Accel/Mag https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview
 
