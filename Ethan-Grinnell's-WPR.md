@@ -160,3 +160,10 @@ Ordered a few parts to tinker with from Mouser. These don't have to be the final
 3) BOSCH BNO055 9-Axis Gyro/Accel/Mag https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview
 
 4) Because it's handy to have, USB->Serial Breakout board https://www.sparkfun.com/products/12731
+
+
+# 1/6/18
+
+Tested the Bosch BNO055 sensor with the Adafruit demo code on the Arduino platform. It immediately worked and gave the Euler Angles for X, Y, and Z rotation. I added a bit to give the raw accelerometer outputs. It works well. I haven't tested the accuracy of the system. I'll do that tomorrow, and start on the Verilog code.
+
+The velocity will have to come from a continuous measurement of acceleration with the equation V=v0+a*t
