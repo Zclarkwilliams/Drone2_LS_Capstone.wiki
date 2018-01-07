@@ -1,1 +1,1 @@
-(PID Without a PhD)[https://m.eet.com/media/1112634/f-wescot.pdf]
+[PID Without a PhD](https://m.eet.com/media/1112634/f-wescot.pdf)
