@@ -39,7 +39,7 @@ Thoughts:
 Worked on documentation for control system - Uploaded to GIT
 
 
-# 12/30/2018:
+# 12/30/2017:
 Researching arduipilot.org code. Their Inertial Control algorithm takes angles, converts to motor accelerations, which then goes to the PWM converter and out to servos
 
 The "Cheerson CX-20 Open Source" version uses this code. The banggood.com website also includes default parameters for the arduipilot code at: http://imgmgr.banggood.com/images/upload/2015/05/%E5%BC%80%E6%BA%902014.param
@@ -162,13 +162,13 @@ Ordered a few parts to tinker with from Mouser. These don't have to be the final
 4) Because it's handy to have, USB->Serial Breakout board https://www.sparkfun.com/products/12731
 
 
-# 1/6/18
+# 1/6/2018
 
 Tested the Bosch BNO055 sensor with the Adafruit demo code on the Arduino platform. It immediately worked and gave the Euler Angles for X, Y, and Z rotation. I added a bit to give the raw accelerometer outputs. It works well. I haven't tested the accuracy of the system. I'll do that tomorrow, and start on the Verilog code.
 
 The velocity will have to come from a continuous measurement of acceleration with the equation V=v0+a*t
 
-# 1/7/18
+# 1/7/2018
 
 I spent a lot of time today working on the Arduino code for the BOSCH BNO055 sensor calibration and velocity calculation. The calibration was difficult to perform for the accelerometer. The magnetometer and gyro calibrations were very easy. The accelerometer calibration requires rotating the sensor along one axis in 45 degree increments while pausing for a few seconds at each location. The other two axis should remain unchanged. I'm not sure why this was difficult, but I had to rotate a lot to get it calibrate.
 
@@ -230,4 +230,4 @@ typedef struct
 
 ```
 
-Now the sensor offset values make sense. I also read why calibration restore still required all sensor calibrations, it seems to be an issue of timing. The calibration restore has to be initiated only a few ms after bno.begin(), otherwise the auto-calibration will have already started and it won't use the loaded parameters. 
+Now the sensor offset values make sense. I also read why calibration restore still required all sensor calibrations, it seems to be an issue of timing. The calibration restore has to be initiated only a few ms after bno.begin(), otherwise the auto-calibration will have already started and it won't use the loaded parameters. That's a huge win. Now the sensors can use a stored calibration and not force user calibration after every power-on before giving accurate measurements. Magnetometer calibration is still suggested, which is OK, that is a very easy calibration to complete, just wave the sensor around a bit.
