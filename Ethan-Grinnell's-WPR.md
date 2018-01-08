@@ -204,3 +204,30 @@ We might be able to get around recalibrating the sensor by storing the calibrati
 
 Really Simple Fixed Point Library
 [Open Cores Fixed Point ](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/blob/master/Source-Code/OpenCoresFixedPointLibrary/fixed_point_arithmetic_parameterized_latest.tar.gz?raw=true)
+
+
+# 1/8/2018
+
+After reading several forum posts on the Adafruit support forum I noticed that one user commented that the library has all of the calibration offset data types as uint16_t, this is incorrect. The offsets are all signed integers. They are offsets +/- some value from 0. Interpreting this as an unsigned int gives false values. I modified Adafruit_BNO055.h starting at line 45 to:
+
+```
+typedef struct
+{
+    int16_t accel_offset_x;
+    int16_t accel_offset_y;
+    int16_t accel_offset_z;
+    int16_t gyro_offset_x;
+    int16_t gyro_offset_y;
+    int16_t gyro_offset_z;
+    int16_t mag_offset_x;
+    int16_t mag_offset_y;
+    int16_t mag_offset_z;
+
+    int16_t accel_radius;
+    int16_t mag_radius;
+} adafruit_bno055_offsets_t;
+
+
+```
+
+Now the sensor offset values make sense. I also read why calibration restore still required all sensor calibrations, it seems to be an issue of timing. The calibration restore has to be initiated only a few ms after bno.begin(), otherwise the auto-calibration will have already started and it won't use the loaded parameters. 
