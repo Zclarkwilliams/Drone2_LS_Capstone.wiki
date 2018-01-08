@@ -167,3 +167,30 @@ Ordered a few parts to tinker with from Mouser. These don't have to be the final
 Tested the Bosch BNO055 sensor with the Adafruit demo code on the Arduino platform. It immediately worked and gave the Euler Angles for X, Y, and Z rotation. I added a bit to give the raw accelerometer outputs. It works well. I haven't tested the accuracy of the system. I'll do that tomorrow, and start on the Verilog code.
 
 The velocity will have to come from a continuous measurement of acceleration with the equation V=v0+a*t
+
+# 1/7/18
+
+I spent a lot of time today working on the Arduino code for the BOSCH BNO055 sensor calibration and velocity calculation. The calibration was difficult to perform for the accelerometer. The magnetometer and gyro calibrations were very easy. The accelerometer calibration requires rotating the sensor along one axis in 45 degree increments while pausing for a few seconds at each location. The other two axis should remain unchanged. I'm not sure why this was difficult, but I had to rotate a lot to get it calibrate.
+
+I also worked on code to determine the X, Y, and Z velocities. It works OK, but I had to set a noise floor on acceleration. Otherwise the Zero-deviation of the acceleration axis lead to wildly incorrect velocities. Here's the basic code:
+
+```
+
+void updateVelocity(float * xVel, float * yVel, float * zVel, imu::Vector<3> accel) {
+  #define ACCEL_ZERO_LIMIT 0.5
+  float xAccel = 0;
+  float yAccel = 0;
+  float zAccel = 0;
+  if ( abs(accel.x()) > ACCEL_ZERO_LIMIT ) xAccel = accel.x();
+  if ( abs(accel.y()) > ACCEL_ZERO_LIMIT ) yAccel = accel.y();
+  if ( abs(accel.z()) > ACCEL_ZERO_LIMIT ) zAccel = accel.z();
+  *xVel = *xVel + xAccel*(float(BNO055_SAMPLERATE_DELAY_MS)/float(1000));
+  *yVel = *yVel + yAccel*(float(BNO055_SAMPLERATE_DELAY_MS)/float(1000));
+  *zVel = *zVel + zAccel*(float(BNO055_SAMPLERATE_DELAY_MS)/float(1000));
+}
+
+```
+
+I'm not positive that the sign of the velocities is correct. With the sample rate being 100ms it was difficult to see the velocity for that time interval since each interval was printed as a new line on the terminal screen.
+
+[BOSCK BNO055 Arduino Code](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/blob/master/wikiFiles/grinnell/rawdata.ino)
