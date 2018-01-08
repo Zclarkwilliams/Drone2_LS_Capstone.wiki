@@ -195,7 +195,7 @@ void updateVelocity(float * xVel, float * yVel, float * zVel, imu::Vector<3> acc
 
 I'm not positive that the sign of the velocities is correct. With the sample rate being 100ms it was difficult to see the velocity for that time interval since each interval was printed as a new line on the terminal screen.
 
-[BOSCH BNO055 Arduino Code](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wikiFiles/grinnell/BNO055_Testing.ino)
+[BOSCH BNO055 Arduino Code](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/blob/master/wikiFiles/grinnell/BNO055_Testing.ino)
 
 We might be able to get around recalibrating the sensor by storing the calibration data and restoring it on boot, per this example:
 
