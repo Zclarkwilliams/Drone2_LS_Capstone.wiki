@@ -172,6 +172,8 @@ The velocity will have to come from a continuous measurement of acceleration wit
 
 I spent a lot of time today working on the Arduino code for the BOSCH BNO055 sensor calibration and velocity calculation. The calibration was difficult to perform for the accelerometer. The magnetometer and gyro calibrations were very easy. The accelerometer calibration requires rotating the sensor along one axis in 45 degree increments while pausing for a few seconds at each location. The other two axis should remain unchanged. I'm not sure why this was difficult, but I had to rotate a lot to get it calibrate.
 
+The most worrisome aspect of this is that it needs to be done at every power-on or after a hardware reset, so this is something that we'll have to do with the fully assembled drone.
+
 I also worked on code to determine the X, Y, and Z velocities. It works OK, but I had to set a noise floor on acceleration. Otherwise the Zero-deviation of the acceleration axis lead to wildly incorrect velocities. Here's the basic code:
 
 ```
