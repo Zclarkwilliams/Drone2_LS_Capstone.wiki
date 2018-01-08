@@ -200,3 +200,7 @@ I'm not positive that the sign of the velocities is correct. With the sample rat
 We might be able to get around recalibrating the sensor by storing the calibration data and restoring it on boot, per this example:
 
 [Store/Restore Calibration Offset](https://github.com/adafruit/Adafruit_BNO055/blob/master/examples/restore_offsets/restore_offsets.ino)
+
+
+Really Simple Fixed Point Library
+[Open Cores Fixed Point ](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/blob/master/Source-Code/OpenCoresFixedPointLibrary/fixed_point_arithmetic_parameterized_latest.tar.gz?raw=true)
