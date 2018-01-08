@@ -227,7 +227,47 @@ typedef struct
     int16_t mag_radius;
 } adafruit_bno055_offsets_t;
 
-
 ```
 
 Now the sensor offset values make sense. I also read why calibration restore still required all sensor calibrations, it seems to be an issue of timing. The calibration restore has to be initiated only a few ms after bno.begin(), otherwise the auto-calibration will have already started and it won't use the loaded parameters. That's a huge win. Now the sensors can use a stored calibration and not force user calibration after every power-on before giving accurate measurements. Magnetometer calibration is still suggested, which is OK, that is a very easy calibration to complete, just wave the sensor around a bit.
+
+Sigh... I was going to report this on their github page and saw that it had been reported over 6 months ago with no action. I added a comment to that issue. I also noticed another unresolved issue that the setCalData function incorrecly mapped the calibration registers, so the calibration's aren't restored correctly. I applied the changes to my local copy of the library. The sequence should be: accel, mag, gyro, accel_rad, mag_rad. They had: accel, gyro, mag, accel_rad, mag_rad. My fixed code is below, it could have been fixed by swapping the indices, but I like it being in the order that the registers are in instead of an arbitrary order.
+
+```
+void Adafruit_BNO055::setSensorOffsets(const uint8_t* calibData)
+{
+    adafruit_bno055_opmode_t lastMode = _mode;
+    setMode(OPERATION_MODE_CONFIG);
+    delay(25);
+
+    /* A writeLen() would make this much cleaner */
+    write8(ACCEL_OFFSET_X_LSB_ADDR, calibData[0]);
+    write8(ACCEL_OFFSET_X_MSB_ADDR, calibData[1]);
+    write8(ACCEL_OFFSET_Y_LSB_ADDR, calibData[2]);
+    write8(ACCEL_OFFSET_Y_MSB_ADDR, calibData[3]);
+    write8(ACCEL_OFFSET_Z_LSB_ADDR, calibData[4]);
+    write8(ACCEL_OFFSET_Z_MSB_ADDR, calibData[5]);
+
+    write8(MAG_OFFSET_X_LSB_ADDR, calibData[6]);
+    write8(MAG_OFFSET_X_MSB_ADDR, calibData[7]);
+    write8(MAG_OFFSET_Y_LSB_ADDR, calibData[8]);
+    write8(MAG_OFFSET_Y_MSB_ADDR, calibData[9]);
+    write8(MAG_OFFSET_Z_LSB_ADDR, calibData[10]);
+    write8(MAG_OFFSET_Z_MSB_ADDR, calibData[11]);
+
+    write8(GYRO_OFFSET_X_LSB_ADDR, calibData[12]);
+    write8(GYRO_OFFSET_X_MSB_ADDR, calibData[13]);
+    write8(GYRO_OFFSET_Y_LSB_ADDR, calibData[14]);
+    write8(GYRO_OFFSET_Y_MSB_ADDR, calibData[15]);
+    write8(GYRO_OFFSET_Z_LSB_ADDR, calibData[16]);
+    write8(GYRO_OFFSET_Z_MSB_ADDR, calibData[17]);
+
+    write8(ACCEL_RADIUS_LSB_ADDR, calibData[18]);
+    write8(ACCEL_RADIUS_MSB_ADDR, calibData[19]);
+
+    write8(MAG_RADIUS_LSB_ADDR, calibData[20]);
+    write8(MAG_RADIUS_MSB_ADDR, calibData[21]);
+
+    setMode(lastMode);
+}
+```
