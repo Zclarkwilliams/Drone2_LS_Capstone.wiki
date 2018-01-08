@@ -198,4 +198,5 @@ I'm not positive that the sign of the velocities is correct. With the sample rat
 [BOSCK BNO055 Arduino Code](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/blob/master/wikiFiles/grinnell/rawdata.ino)
 
 We might be able to get around recalibrating the sensor by storing the calibration data and restoring it on boot, per this example:
+
 [Store/Restore Calibration Offset](https://github.com/adafruit/Adafruit_BNO055/blob/master/examples/restore_offsets/restore_offsets.ino)
