@@ -271,3 +271,5 @@ void Adafruit_BNO055::setSensorOffsets(const uint8_t* calibData)
     setMode(lastMode);
 }
 ```
+
+At the end of the day, I never got the restore calibration profile working well. It restored, but still required manual calibration. However, I discovered that setting the clock to use the external clock made calibration much quicker and gave a lower noise floor on the accelerometer. The onboard clock varies by as much as 3%, apparently the off chip clock is much better.
