@@ -16,7 +16,6 @@
 [SPT50 Sub-Micro Pan & Tilt Kit](https://www.servocity.com/spt50) <br>
 
 
-
 #### Lattice MachX03 Resources <br>
 [Purchase Link](http://www.latticestore.com/products/tabid/417/categoryid/59/productid/25000/searchid/1/default.aspx?searchvalue=xo3*) <br>
 
@@ -25,3 +24,6 @@
 
 #### Hardware We Already Have <br>
 [G-MOUSE BS-280 GPS Module](http://www.goodluckbuy.com/g-mouse-bestar-bs-280-gps-module-integrated-active-antenna-for-rc-airplanes.html) <br>
+
+### PID Control <br>
+[PID Without a PhD](https://m.eet.com/media/1112634/f-wescot.pdf) <br>
