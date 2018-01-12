@@ -1,7 +1,7 @@
 ## Engineering Design Logs
 
-[Brett Creeley](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wiki/Brett-Creeley's-Engineering-Design-Log) <p>
-[Daniel Christiansen](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wiki/Daniel-Christiansen's-Engineering-Design-Log) <p>
-[Ethan Grinnell](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wiki/Ethan-Grinnell's-Engineering-Design-Log) <p>
-[Kirk Hooper](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wiki/Kirk-Hooper's-Engineering-Design-Log) <p>
-[Zackary Clark-Williams](https://github.com/Zclarkwilliams/Drone2_LS_Capstone/wiki/Zachary-Clark-Williams's-Engineering-Design-Log) <p>
+Brett Creeley -- Add link to your design log here! <p>
+Daniel Christiansen -- -- Add link to your design log here! <p>
+Ethan Grinnell -- Add link to your design log here! <p>
+Kirk Hooper -- Add link to your design log here! <p>
+Zackary Clark-Williams -- Add link to your design log here! <p>
