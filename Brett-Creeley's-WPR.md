@@ -2,6 +2,24 @@
 
 **This Week**
 
+* Created a high level block diagram of how the previous team had the CX-20 Drone and MachXO2 wired.
+* Started diving deeper into PID control and starting to understand how we need to use it for our system.
+* Found resources on how to implement PID control that allows us to avoid excessive multiplication and any division.
+    * The method makes an assumption that the PID control block always runs at a set interval (i.e. every 1ms).  This is used as the integration interval and the derivate dt.
+    * This is important because it will speed up and simplify our PID control and the MachXO3 doesn't support division.
+    * If this doesn't work PID will be much more complicated.
+* Met with the team to break up some responsibilities and discuss some of our thoughts.
+* Spent a small amount of time exploring Lattice Diamond software and simulation.
+* Started skimming through my Verilog book from ECE351 to get up to speed.
+
 **Next Week**
 
+* Start working on preliminary/detailed schedule.
+* Continue research on PID control.
+    * Try and build a basic PID block and see if it is synthesizable and run it through a test bench.
+* Work on the Software architecture.
+* Proofread/help with the PDS.
+* Proofread/help with the Proposal.
+
 **Issues/Blocks**
+* It is going to be important to figure how to scale the output from the receiver (set-points) to the same level as the output from the IMU (process variables) so they can be used to determine the error for PID control.
