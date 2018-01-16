@@ -27,3 +27,4 @@
 
 ### PID Control <br>
 [PID Without a PhD](https://m.eet.com/media/1112634/f-wescot.pdf) <br>
+[Simplified PID Arduino Library](http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/)
