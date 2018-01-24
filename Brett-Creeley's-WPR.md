@@ -23,3 +23,22 @@
 
 **Issues/Blocks**
 * It is going to be important to figure how to scale the output from the receiver (set-points) to the same level as the output from the IMU (process variables) so they can be used to determine the error for PID control.
+
+## 1/21/2018
+
+**This Week**
+* Started work on preliminary schedule by creating an outline.
+* Proofread the PDS.
+* Met with team to come up with initial software design architecture.
+* Skimmed over Lattice Semiconductor MachXO3 debugging tool reference document.
+* Implemented simple pwm_to_value algorithm.
+
+**Next Week**
+* Create Lattice Diamond skeleton project to be stored under Source-Code in the repo.  This will allow for everyone to be on the same page when we push/pull code.
+* Create a .gitignore file so no unnecessary Lattice Diamond files are uploaded to the Github.
+* Finish preliminary schedule.
+* Start final schedule in M$ Project.
+* Continue researching PID especially how Arducopter does it because we have decided to model our PID controller after theirs.
+
+**Blocks**
+* None
