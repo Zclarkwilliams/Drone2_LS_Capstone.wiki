@@ -1,7 +1,7 @@
 # Description
 This page will serve as a reference for how to use git along with examples.  Also the git flow of this project will be described below.  All of the examples shown were done on the Linux command line.  Please feel free to make any corrections and/or additions as long as a helpful edit message is left along with the edit.  Git on with it! <p>
 
-Always remember that anything you are doing locally on your machine does not affect the GitHub repository *unless* you do a *push*, so feel free to experiment with creating branches, deleting branches, editing files, merging, and anything else locally.
+Always remember that anything you are doing locally on your machine does not affect the GitHub repository **unless** you do a **push**, so feel free to experiment with creating branches, deleting branches, editing files, merging, and anything else locally.
 
 [Official Git Documentation](https://git-scm.com/doc)
 
