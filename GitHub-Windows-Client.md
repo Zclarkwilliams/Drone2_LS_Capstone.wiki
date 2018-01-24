@@ -1,1 +1,2 @@
-## GitHub Windows Client Helpful Hints ##
+# Description <p>
+This file contains helpful information on how to work with Git/GitHub using the Windows Desktop Client application.  This is a work in progress because I have not used it yet, so more stuff will get added as the project moves forward.  Please make changes and leave an edit message as to why you made that change or added some new information.  Git on with it! <p>
