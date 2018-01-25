@@ -1,6 +1,6 @@
 # Weekly Progress Report <br>
  
-## Week 1 - 11/10/2018 <br>
+## Week 1 - 01/10/2018 <br>
 
 ### Completed This Week <br>
  - This week I characterized the original receiver that came with the Cheerson CX-20 drone.  <br>
@@ -19,12 +19,12 @@
  - Understand the I2C IP Block <br>
  - Complete a Product Design Specification <br>
  
-## Week 2 - 11/19/2018 <br>
+## Week 2 - 01/19/2018 <br>
 
 ### Completed This Week <br>
  - This week I wrote the Product Design Specification for this project <br>
  - There was research and development done into the process of developing the code for the I2C interface module <br>
- - This also was started from the developing how to interface the MPU-9250 IMU with the MachXO3FL 
+ - This also was started from the developing how to interface the MPU-9250 IMU with the MachXO3FL <br>
 
 ### Issues Encountered This Week  <br>
  - The PDS needs more detail and specification, so I will be elongating the document to meet grading rubric specs  <br>
@@ -32,3 +32,19 @@
 ### Next Weeks Tasks <br>
  - I will be finishing the I2C interface module <br>
  - I will be finishing the IMU interface with the MachXO3 <br>
+
+
+## Week 3 - 01/25/2018 <br>
+
+### Completed This Week <br>
+ - Finalized the Product Design Specification<br>
+ - Research and Developing how to interface the MPU-9250 IMU with the MachXO3FL <br>
+ - Worked on developing the I2C module to interface with the IMU <br>
+
+### Issues Encountered This Week  <br>
+ - The I2C implementation is confusing and need more work to properly work <br>
+ - Whats a quaternion and can we work with it or do we need to convert it? <br>
+
+### Next Weeks Tasks <br>
+ - I will be continuing working on the I2C module <br>
+ - I will be continuing working on the IMU interface with the MachXO3 module <br>
