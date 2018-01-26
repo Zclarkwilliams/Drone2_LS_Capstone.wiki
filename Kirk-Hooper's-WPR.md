@@ -31,7 +31,6 @@
 * Met with team on Sunday for initial software design architecture brainstorming.
 * Continued research on PID control.
 * Updated / uploaded several docs and pictures located on the GitHub.
-* Updated / uploaded several docs and pictures located on the GitHub.
 * Researched quaternians and the benefit of using them with this project.
 
 **Issues Encountered:**
