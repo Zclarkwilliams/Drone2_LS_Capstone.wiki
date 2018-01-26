@@ -1,4 +1,4 @@
-**Week of 1/15/2018**
+***Week of 1/15/2018***
 
 **Completed Tasks:**
 
@@ -22,7 +22,7 @@
 * Help with editing / reviewing any other documentation where needed (ie PDS).
 * Continue with research on PID control in order to gain a good understanding for software implementation.
 
-**Week of 1/22/2018**
+***Week of 1/22/2018***
 
 **Completed Tasks:**
 
