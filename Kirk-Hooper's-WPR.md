@@ -21,3 +21,26 @@
 * Begin drafting a project proposal with Daniel.
 * Help with editing / reviewing any other documentation where needed (ie PDS).
 * Continue with research on PID control in order to gain a good understanding for software implementation.
+
+**Week of 1/22/2018**
+
+**Completed Tasks:**
+
+* Drafted project proposal and PowerPoint presentation.
+* Proofread the PDS and identified missing sections according to the grading rubric.
+* Met with team on Sunday for initial software design architecture brainstorming.
+* Continued research on PID control.
+* Updated / uploaded several docs and pictures located on the GitHub.
+* Updated / uploaded several docs and pictures located on the GitHub.
+* Researched quaternians and the benefit of using them with this project.
+
+**Issues Encountered:**
+
+* PID control and implementation is quite challenging to get a firm grasp on, will continue to research.
+
+**Tasks to be completed:**
+
+* Finalize project proposal and presentation for Rahul.
+* Continue to help with editing / reviewing any other documentation where needed.
+* Continue with research on PID control.
+* Figure out the mathematical formulas (PID, quaternians, Euler angles etc.) that need to be implemented.
