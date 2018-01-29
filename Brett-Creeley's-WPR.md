@@ -42,3 +42,24 @@
 
 **Blocks**
 * None
+
+## 1/28/2018
+
+**This Week**
+* Created all of our top level modules and connected them.
+    * Simulated/Synthesized successfully.
+* Wrote a Tcl script to configure the project automagically.
+    * Allows for the project configuration to remain consistent over different dev machines.
+* Finished creating an initial Lattice Diamond project for Drone2.
+    * Merged into master under Source-Code/Drone2
+
+**Next Week**
+* Write the internals of the Receiver module.
+    * Allows us to see how granular the receiver pwm really is by adjusting trim values 1 by 1 and seeing what granularity this module can provide.
+* Finish project schedule with Daniel.
+* Review the Project Proposal.
+* Review the power point presentation that we are presenting to Rahul.
+
+***Blocks**
+* We are still not completely clear on how wide the buses need to be between modules.
+    * More of a TODO than a block.
