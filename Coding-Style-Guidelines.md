@@ -15,6 +15,7 @@
 
 **Constant variable names** (i.e. parameters, localparams, `defines)
 * Use all capitals with underscore separators
+* Be explicit about the size of the constant
 ```verilog
     `define READ_CMD 1'b0
     `define WRITE_CMD 1'b0
