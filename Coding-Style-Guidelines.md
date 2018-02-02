@@ -23,6 +23,12 @@
     localparam [31:0] DEFAULT_COW_ADDR = 32'hdead_beef;
 ```
 
+**Verilog file names**
+* Synthesis and Simulation files (module name with .v appended to end)
+    * sample_module.v
+* Simulation only files (module name prefixed with test_ and .v appending to end)
+    * test_sample_module.v
+
 **Verilog file/module header comment**
 ```verilog
 /**
