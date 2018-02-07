@@ -43,3 +43,22 @@
 * Continue to help with editing / reviewing any other documentation where needed.
 * Continue with research on PID control.
 * Figure out the mathematical formulas (PID, quaternians, Euler angles etc.) that need to be implemented.
+
+***Week of 1/29/2018***
+
+**Completed Tasks:**
+
+* Finished project proposal / PowerPoint presentation.
+* Did further research for the PID module.
+* Reviewed PDS / proposal with team.
+* Completed research on quaternians.
+* Tested Brett's TCL script on my desktop.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue research on PID control.
+* Attend software meeting on Sunday to help troubleshoot I2C for the MMU.
