@@ -48,3 +48,27 @@
 ### Next Weeks Tasks <br>
  - I will be continuing working on the I2C module <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
+
+## Week 3 - 02/02/2018 <br>
+
+### Completed This Week <br>
+ - Continued to work on the I2C embedded function block IMU interface module <br>
+
+### Issues Encountered This Week  <br>
+ - The I2C implementation is jumping around the state machine randomly and seems to be sending random data <br>
+
+### Next Weeks Tasks <br>
+ - I will be continuing working on the I2C module <br>
+ - I will be continuing working on the IMU interface with the MachXO3 module <br>
+
+## Week 3 - 02/08/2018 <br>
+
+### Completed This Week <br>
+ - Continued to work on the I2C embedded function block IMU interface module <br>
+
+### Issues Encountered This Week  <br>
+ - Still having issues controlling the state transitions with no random data sending out the bus <br>
+
+### Next Weeks Tasks <br>
+ - I will be continuing working on the I2C module <br>
+ - I will be continuing working on the IMU interface with the MachXO3 module <br>
