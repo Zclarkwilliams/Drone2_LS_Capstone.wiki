@@ -72,3 +72,15 @@
 ### Next Weeks Tasks <br>
  - I will be continuing working on the I2C module <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
+
+## Week 3 - 02/15/2018 <br>
+
+### Completed This Week <br>
+ - Nothing was completed this week, I have been unable to get I2C to interface with the MPU9250 <br>
+
+### Issues Encountered This Week  <br>
+ - Still having issues controlling the state transitions with no random data sending out the bus <br>
+
+### Next Weeks Tasks <br>
+ - I will be continuing working on the I2C module by integrating Ethan's module process into mine <br>
+ - I will be continuing working on the IMU interface with the MachXO3 module <br>
