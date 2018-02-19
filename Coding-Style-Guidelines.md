@@ -32,18 +32,12 @@
 **Verilog file/module header comment**
 ```verilog
 /**
- * Copyright ???
- *
  * Team: 
  *     Drone2 Capstone 2018
  * Authors:
- *     Daniel Christiansen    (email address?)
- *     Zachary Clark-Williams (email address?)
- *     Brett Creeley          (email address?)
- *     Ethan Grinnell         (email address?)
- *     Kirk Hooper            (email address?)
- * Version:
- *     Do we need this with GitHub versioning?
+ *     Daniel Christiansen, Zachary Clark-Williams, Brett Creeley, Ethan Grinnell, Kirk Hooper
+ * Author:
+ *     Brett Creeley
  */
 
 /**
