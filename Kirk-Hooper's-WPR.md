@@ -62,3 +62,49 @@
 
 * Continue research on PID control.
 * Attend software meeting on Sunday to help troubleshoot I2C for the MMU.
+
+***Week of 2/05/2018***
+
+**Completed Tasks:**
+
+* Continued with PID control research.
+* Attended troubleshooting software meeting.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Write up PID formulas / start a rough draft of potential state machine for PID control.
+* Draft a template for testing documentation.
+
+***Week of 2/12/2018***
+
+**Completed Tasks:**
+
+* Made some VERY rough draft state machine sketches for PID 
+* Began writing testing document template.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Finish writing testing document template.
+* Continue with PID drafting, talk with Daniel during next meeting about PID
+
+***Week of 2/19/2018***
+
+**Completed Tasks:**
+
+* Finished testing document template.
+
+**Issues Encountered:**
+
+* Nothing this week but next week I won't be able to complete much as I'm having surgery.
+
+**Tasks to be completed:**
+
+* Still need to continue helping with testing and PID
