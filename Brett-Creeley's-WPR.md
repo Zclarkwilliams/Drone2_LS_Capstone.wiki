@@ -63,3 +63,27 @@
 ***Blocks**
 * We are still not completely clear on how wide the buses need to be between modules.
     * More of a TODO than a block.
+
+## 2/19/2018
+
+**This Week**
+* Finished implementing and testing for synthesis (still needs more simulation work) receiver module in verilog.
+    * Finished and thoroughly (synthesis and simulation) pwm_reader module in verilog.
+    * Finished thoroughly tested (synthesis and simulation) pwm_to_value module in verlog.
+* Worked with Daniel to hook the receiver module up to the pwm_generator module on the MachX03 FPGA.
+    * Compared output of the physical receiver (pwm signal) to our verilog implementation and it was identical with some minor adjustments to trims.
+    * Had some issues with initializing/starting the remote controller (seems to be some weird startup sequence).
+* Successfully merged all receiver (and submodules) and pwm_generator (and submodules) into main Drone2 master branch.
+    * Project is compiling and synthesizing.
+    * Still missing the inner connections (PID, pid_mixer, and imu).
+* Updated the project_setup.tcl script to now recognize new files in the impl/source folder and adds them to the project accordingly.
+
+**Next Week**
+* Collaborate with Daniel and Kirk and start working on pieces of the P/PID controllers.
+* Update my engineering design log (have fallen behind).
+* Setup a VM on my new workstation to improve development speed.
+    * Currently working on a much slower laptop that takes ages to synthesize projects.
+* Start working on Software Design Document because we have implemented pieces of our design.
+
+***Blocks**
+* The remote controller for the Drone seems to have an inconsistent start up method, or maybe we don't know the exact method.  We had issues getting it to constantly start up and the instructions don't shed much light.
