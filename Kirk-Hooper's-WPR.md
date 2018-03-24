@@ -161,6 +161,7 @@
 
 * Start working on the motor mixer.
 * Continue editing testing plan document as test results are collected (get with Daniel).
+* Upload design log to team wiki.
 
 ***Week of 3/19/2018***
 
@@ -176,3 +177,4 @@
 
 * Start working on the motor mixer.
 * Continue editing testing plan document as test results are collected (get with Daniel).
+* Upload design log to team wiki.
