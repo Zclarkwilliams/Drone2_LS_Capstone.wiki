@@ -125,3 +125,54 @@
 * PID state machine / mathematical functions.
 * Continue editing the testing plan document.
 * Collaborate with Brett and Daniel to start working on pieces of the P/PID controllers.
+* Help with testing where needed. 
+
+***Week of 3/5/2018***
+
+**Completed Tasks:**
+
+* Updated design log with preliminary PID state machine / mathematical functions.
+* Added additional sections to the testing plan document.
+* Met with team to discuss PID control issues.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue with PID control (potentially write up some pseudo code).
+* Continue editing testing plan document as needed.
+* Continue to help with testing where needed. 
+
+***Week of 3/12/2018***
+
+**Completed Tasks:**
+
+* Uploaded testing plan documentation to team GoogleDrive and merged it with Brett's preliminary design documentation.
+* Discussed team goals / team schedule for finals week and spring break. 
+* Did more work on PID control with the team.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Start working on the motor mixer.
+* Continue editing testing plan document as test results are collected (get with Daniel).
+
+***Week of 3/19/2018***
+
+**Completed Tasks:**
+
+* No significant progress made this week. On hiatus for finals week.
+
+**Issues Encountered:**
+
+* No significant progress made this week. On hiatus for finals week.
+
+**Tasks to be completed:**
+
+* Start working on the motor mixer.
+* Continue editing testing plan document as test results are collected (get with Daniel).
