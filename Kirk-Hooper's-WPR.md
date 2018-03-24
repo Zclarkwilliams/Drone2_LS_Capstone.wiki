@@ -108,3 +108,20 @@
 **Tasks to be completed:**
 
 * Still need to continue helping with testing and PID
+
+***Week of 2/26/2018***
+
+**Completed Tasks:**
+
+* Nothing completed this week.
+
+**Issues Encountered:**
+
+* Was recovering from surgery this week so no work was done.
+
+**Tasks to be completed:**
+
+* Update design log.
+* PID state machine / mathematical functions.
+* Continue editing the testing plan document.
+* Collaborate with Brett and Daniel to start working on pieces of the P/PID controllers.
