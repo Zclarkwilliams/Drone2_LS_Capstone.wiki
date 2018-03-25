@@ -24,3 +24,110 @@ Working on porting the Adafruit BNO055 I2C library for Arduino over to the FPGA
 
 - Continue figuring out the I2C components of the MachX03 board.
 - Maybe investiage the OpenCores I2C module, I found reference to it on the Lattice website, so it has to be somewhat decent.
+
+
+
+# 1/22/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+
+# 1/29/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+# 2/2/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+# 2/12/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+# 2/19/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+# 2/26/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+
+# 3/5/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+
+# 3/12/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+
+# 3/19/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
+# 3/26/2018
+
+## This Week
+
+
+## Next Week
+
+
+## Issues/Blocks
+
