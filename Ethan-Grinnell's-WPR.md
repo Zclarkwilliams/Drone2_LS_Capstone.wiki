@@ -256,4 +256,16 @@ None - Yay!
 ## Issues/Blocks
 - None
 
+# 04/01/2018
+
+## This Week
+- Completed data write out to Arduino. Verified that Euler angles correspond to actual motions. Looks good there.
+-I have not validated that the axis are mapped correctly, it looks like Z and X might be swapped
+
+
+## Next Week
+- Determine correct axis mapping
+
+## Issues/Blocks
+- None
 
