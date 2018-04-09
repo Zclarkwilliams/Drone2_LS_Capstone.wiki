@@ -12,7 +12,7 @@
  - As well I researched and learned more about the IMU MP-9250 to assess viability as our drones stability sensor <br>
 
 ### Issues Encountered This Week  <br>
- - I ran in to no issues this week through my work.  <br>
+ - I ran in to no issues this week through my work  <br>
 
 ### Next Weeks Tasks <br>
  - Set up an initialization, calibration, and interface program for the MPU-9250 <br>
@@ -49,7 +49,7 @@
  - I will be continuing working on the I2C module <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
 
-## Week 3 - 02/02/2018 <br>
+## Week 4 - 02/02/2018 <br>
 
 ### Completed This Week <br>
  - Continued to work on the I2C embedded function block IMU interface module <br>
@@ -61,7 +61,7 @@
  - I will be continuing working on the I2C module <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
 
-## Week 3 - 02/08/2018 <br>
+## Week 5 - 02/08/2018 <br>
 
 ### Completed This Week <br>
  - Continued to work on the I2C embedded function block IMU interface module <br>
@@ -73,7 +73,7 @@
  - I will be continuing working on the I2C module <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
 
-## Week 3 - 02/15/2018 <br>
+## Week 6 - 02/15/2018 <br>
 
 ### Completed This Week <br>
  - Nothing was completed this week, I have been unable to get I2C to interface with the MPU9250 <br>
@@ -84,3 +84,27 @@
 ### Next Weeks Tasks <br>
  - I will be continuing working on the I2C module by integrating Ethan's module process into mine <br>
  - I will be continuing working on the IMU interface with the MachXO3 module <br>
+
+## Week 7 - 02/22/2018 <br>
+
+### Completed This Week <br>
+ - I have consolidated the i2c module efforts of Ethan G. and mine due to his working module <br>
+
+### Issues Encountered This Week  <br>
+ - Need to verify working module of i2c consolidated <br>
+
+### Next Weeks Tasks <br>
+ - Verifying the newly integrated I2C module <br>
+ - Build MPU module to be control the I2C module communicating with MPU <br>
+
+## Week 8 - 04/5/2018 <br>
+
+### Completed This Week <br>
+ - Worked with the I2C module <br>
+ - Built the initial operation of the MPU module <br>
+
+### Issues Encountered This Week  <br>
+ - N/A <br>
+
+### Next Weeks Tasks <br>
+ - Build MPU module to be control the I2C module communicating with MPU <br>
