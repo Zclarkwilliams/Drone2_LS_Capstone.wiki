@@ -87,3 +87,15 @@
 
 ***Blocks**
 * The remote controller for the Drone seems to have an inconsistent start up method, or maybe we don't know the exact method.  We had issues getting it to constantly start up and the instructions don't shed much light.
+
+## 4/2/2018
+
+**This Week**
+* Updated Schedule.
+    * Marked all completed tasks as such.
+    * Noted in design log which tasks are complete and which tasks still need to be done.
+
+**Next Week**
+* Refactor receiver/pwm reader module to output correct range of values.
+* Start working on Angle Controller and Body Frame Controller.
+* Start working on the Software Design Document.
