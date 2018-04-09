@@ -270,3 +270,16 @@ None - Yay!
 ## Issues/Blocks
 - None
 
+# 04/08/2018
+
+## This Week
+- Corrected Euler angle sequence, documentation error lead to incorrect interpretation of data
+- Found that I was reading rotational acceleration in Arduino code instead of linear acceleration, corrected.
+- All axis mapping verified correct
+
+
+## Next Week
+- Work on documentation
+
+## Issues/Blocks
+- None
