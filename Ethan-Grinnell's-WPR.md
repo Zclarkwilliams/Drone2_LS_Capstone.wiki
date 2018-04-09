@@ -273,10 +273,10 @@ None - Yay!
 # 04/08/2018
 
 ## This Week
-- Corrected Euler angle sequence, documentation error lead to incorrect interpretation of data
+- Corrected Euler angle sequence, Bosch documentation error lead to incorrect interpretation of data
 - Found that I was reading rotational acceleration in Arduino code instead of linear acceleration, corrected.
 - All axis mapping verified correct
-
+- Reduced LUT usage by 1788 by changing a the logic of a single if statement. Total usage is now 1827 with Drone2 code as it exists in Github.
 
 ## Next Week
 - Work on documentation
