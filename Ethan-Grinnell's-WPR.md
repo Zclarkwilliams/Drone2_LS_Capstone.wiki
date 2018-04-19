@@ -283,3 +283,15 @@ None - Yay!
 
 ## Issues/Blocks
 - None
+
+
+# 04/16/2018
+
+## This Week
+- Spent a lot of time creating state transition and data flow diagrams for IMU and I2C code.
+
+## Next Week
+- Work on more documentation
+
+## Issues/Blocks
+- None
