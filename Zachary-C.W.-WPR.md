@@ -130,7 +130,7 @@
  - Build exhaustive test bench with self checking equations and all. <br>
  - Build motor_mixer module to control the calculator sending it the appropriate values for each motor. <br>
 
-## Week 9 - 04/19/2018 <br>
+## Week 10 - 04/19/2018 <br>
 
 ### Completed This Week <br>
  - motor_rate_calculator exhaustive test bench built and validated module as operationally correct after some modifications. <br>
