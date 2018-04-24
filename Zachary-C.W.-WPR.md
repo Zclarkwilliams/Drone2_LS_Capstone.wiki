@@ -104,7 +104,44 @@
  - Built the initial operation of the MPU module <br>
 
 ### Issues Encountered This Week  <br>
- - N/A <br>
+ - This is taking a long time to get the timing, bit changes, and other <br>
+   information correctly operating from the MachXO3. Since Bosch IMU <br>
+   module works, I will leave the pursuit of getting the MPU9250 interface and develop the motor_mixer. <br>
+   I will return to the MPU if time allows after the drone is up and flying. <br>
 
 ### Next Weeks Tasks <br>
- - Build MPU module to be control the I2C module communicating with MPU <br>
+ - Build motor_mixer module and its calculator module to calculate each motor separate from the mixer control flow. <br>
+
+## Week 9 - 04/12/2018 <br>
+
+### Completed This Week <br>
+ - motor_rate_calculator module developed and working with inputs to outputs. <br>
+ - Built a non-exhaustive test bench that checks input and output capabilities and sizes. <br>
+
+### Issues Encountered This Week  <br>
+ - What will the Inputs to the motor_mixer be? <br>
+      -  2's compliment <br>
+      -  signed <br>
+      -  16 bit <br>
+      -  NEED to validate these assumptions
+ - Expected outputs to be 8bit from motor mixer, I see coming issues of granularity. <br>
+
+### Next Weeks Tasks <br>
+ - Build exhaustive test bench with self checking equations and all. <br>
+ - Build motor_mixer module to control the calculator sending it the appropriate values for each motor. <br>
+
+## Week 9 - 04/19/2018 <br>
+
+### Completed This Week <br>
+ - motor_rate_calculator exhaustive test bench built and validated module as operationally correct after some modifications. <br>
+ - Built the motor_mixer module. <br>
+ - Built the exhaustive-as-possible test bench for the motor_mixer. <br>
+
+### Issues Encountered This Week  <br>
+ - Expected outputs to be 8bit from motor mixer, issues of granularity each bit now accounts for 2 so we lose a lot of data. <br>
+ - Need to standardize all inputs and outputs as well as define vs. parameters vs. localparams for each variable/constant. <br>
+
+### Next Weeks Tasks <br>
+ - System test of the motor_mixer module unit connected to the angle_controller module. <br>
+ - Standardize, clean, and comment up all motor_mixer code, including test benches. <br>
+ - Ascertain seesaw for flight/balance testing before we mount all hardware, software, and props to actual drone. <br>
