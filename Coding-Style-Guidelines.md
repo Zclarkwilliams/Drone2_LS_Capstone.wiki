@@ -10,11 +10,11 @@
      * This produces a compiler error if no data type was specified
      * (i.e. wire, reg, inout, etc.) in a variable declaration.
      */
-    `define default nettype none
+    `default_nettype none
 ```
 
 **Constant variable names** (i.e. parameters, localparams, `defines)
-* Use all capitals with underscore separators
+* Use all capitals with \_underscore\_ separators
 * Be explicit about the size of the constant
 ```verilog
     `define READ_CMD 1'b0
@@ -31,14 +31,14 @@
 
 **Verilog file/module header comment**
 ```verilog
-/**
- * Team: 
- *     Drone2 Capstone 2018
- * Authors:
- *     Daniel Christiansen, Zachary Clark-Williams, Brett Creeley, Ethan Grinnell, Kirk Hooper
- * Author:
- *     Brett Creeley
- */
+
+`include "common_defines.v"
+
+ /**                                                                              
+  * ECE 412-413 Capstone Winter/Spring 2018                                       
+  * Team 32 Drone2 SOC                                                            
+  * Ethan Grinnell, Brett Creeley, Daniel Christiansen, Kirk Hooper, Zachary Clark-Williams
+  */                                                                                    
 
 /**
  * sample_module.v - description ...
@@ -47,27 +47,28 @@
  * @DATA_BIT_WIDTH: width of the data bus
  * @ADDR_BIT_WIDTH: width of the address bus
  *
+ * Inouts:
+ * @data: data that is either retrieved or stored from address depending
+ *        on the read_write bit
+ *
  * Outputs:
  * @valid: whether or not the address specified is valid
  *
  * Inputs:
  * @address: address to retrieve the data from
  * @read_write: whether or not this is a read (1'b0) or a write (1'b1)
- *
- * Inouts:
- * @data: data that is either retrieved or stored from address depending
- *        on the read_write bit
  */
 ```
 
 **Module declarations**
 ```verilog
-module sample_module #(parameter DATA_BIT_WIDTH = 32,
-	               parameter ADDR_BIT_WIDTH = 32)
-	              (output wire valid,
-                       input wire [DATA_BIT_WIDTH-1:0] address,
-                       input wire read_write,
-                       inout reg [DATA_BIT_WIDTH-1:0] data);
+module sample_module 
+    #(parameter DATA_BIT_WIDTH = 32,
+      parameter ADDR_BIT_WIDTH = 32))
+     (output wire valid,
+      input wire [DATA_BIT_WIDTH-1:0] address,
+      input wire read_write,
+      inout reg [DATA_BIT_WIDTH-1:0] data);
 ```
 **Module instantiations**
 ```verilog
@@ -75,9 +76,11 @@ module top;
     localparam [5:0] DATA_BIT_WIDTH = 32;
     localparam [5:0] ADDR_BIT_WIDTH = 32;
     // ... more declarations and instantiations here
-    sample_module #(DATA_BIT_WIDTH, ADDR_BIT_WIDTH) instantiation (.data(data),
-                                                                   .address(address),
-                                                                   .ack_in_out(ack));
+    sample_module 
+        #(DATA_BIT_WIDTH, ADDR_BIT_WIDTH) 
+    instantiation (.data(data),
+                   .address(address),
+                   .ack_in_out(ack));
 
     // ... more instantiations
     // ... logic
