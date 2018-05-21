@@ -225,3 +225,47 @@
 
 * Help with Angle Controller and Body Frame Controller.
 * Help with motor mixer module.
+
+**Week of 4/16/2018***
+
+**Completed Tasks:**
+
+* Updated Software Design Document with new motor mixer info
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue to work on documentation
+* Start preparing for software testing / module integration
+
+**Week of 4/23/2018***
+
+**Completed Tasks:**
+
+* Additional minor documentation changes.
+
+**Issues Encountered:**
+
+* Not much completed this week due to being sick.
+
+**Tasks to be completed:**
+
+* Continue to work on documentation
+* Start preparing for software testing / module integration
+
+**Week of 4/30/2018***
+
+**Completed Tasks:**
+
+* Initial software testing (motor mixer, PWM generator)
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue with module testing and documentation of test results (pics, graphs, videos etc.)
