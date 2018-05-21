@@ -178,3 +178,19 @@
 * Start working on the motor mixer.
 * Continue editing testing plan document as test results are collected (get with Daniel).
 * Upload design log to team wiki.
+
+***Week of 3/26/2018***
+
+**Completed Tasks:**
+
+* Started initial motor mixer pseudocode / documentation.
+* Version 2 of test plan written.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Help with Angle Controller and Body Frame Controller.
+* Start preliminary draft of the Software Design Document.
