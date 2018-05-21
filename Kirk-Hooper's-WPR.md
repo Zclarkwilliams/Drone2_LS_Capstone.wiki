@@ -210,7 +210,7 @@
 * Help with Angle Controller and Body Frame Controller.
 * Start preliminary draft of the Software Design Document.
 
-**Week of 4/9/2018***
+***Week of 4/9/2018***
 
 **Completed Tasks:**
 
@@ -226,7 +226,7 @@
 * Help with Angle Controller and Body Frame Controller.
 * Help with motor mixer module.
 
-**Week of 4/16/2018***
+***Week of 4/16/2018***
 
 **Completed Tasks:**
 
@@ -241,7 +241,7 @@
 * Continue to work on documentation
 * Start preparing for software testing / module integration
 
-**Week of 4/23/2018***
+***Week of 4/23/2018***
 
 **Completed Tasks:**
 
@@ -256,7 +256,7 @@
 * Continue to work on documentation
 * Start preparing for software testing / module integration
 
-**Week of 4/30/2018***
+***Week of 4/30/2018***
 
 **Completed Tasks:**
 
