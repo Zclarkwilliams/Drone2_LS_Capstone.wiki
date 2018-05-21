@@ -268,4 +268,40 @@
 
 **Tasks to be completed:**
 
-* Continue with module testing and documentation of test results (pics, graphs, videos etc.)
+* Continue with module testing and documentation of test results (pics, graphs, videos etc.).
+
+***Week of 5/7/2018***
+
+**Completed Tasks:**
+
+* Software testing of motor module, PWM module and receiver module (pics and videos taken).
+* Additional jumper wires / breadboards brought to lab to help with testing.
+* Software Design Documentation updated with Angle Controller and Body Frame Controller information.
+* Updated design log.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue with module testing and documentation of test results (pics, graphs, videos etc.).
+* Module integration of entire PID (angle controller, body frame controller, IMU etc.).
+
+***Week of 5/14/2018***
+
+**Completed Tasks:**
+
+* Software Design Documentation updated to version 2 (new Level 1 and Level 0 modules).
+* Continued with module testing in order to start actual flight testing.
+* Reorganized team's Google Drive
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Continue with module testing and documentation of test results (pics, graphs, videos etc.).
+* Module integration of entire PID (angle controller, body frame controller, IMU etc.) so that flight testing can occur.
+* Write Bill of Materials
