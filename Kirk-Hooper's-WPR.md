@@ -209,3 +209,19 @@
 
 * Help with Angle Controller and Body Frame Controller.
 * Start preliminary draft of the Software Design Document.
+
+**Week of 4/9/2018***
+
+**Completed Tasks:**
+
+* First draft of Software Design Document created.
+* Rough draft of Level 1 / Level 0 software modules created.
+
+**Issues Encountered:**
+
+* Nothing significant to report.
+
+**Tasks to be completed:**
+
+* Help with Angle Controller and Body Frame Controller.
+* Help with motor mixer module.
