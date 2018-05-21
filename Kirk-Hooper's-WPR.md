@@ -183,6 +183,21 @@
 
 **Completed Tasks:**
 
+* No significant progress made this week. On hiatus for spring break.
+
+**Issues Encountered:**
+
+* No significant progress made this week. On hiatus for spring break.
+
+**Tasks to be completed:**
+
+* Start working on the motor mixer.
+* Continue editing testing plan document as test results are collected (get with Daniel).
+
+***Week of 4/2/2018***
+
+**Completed Tasks:**
+
 * Started initial motor mixer pseudocode / documentation.
 * Version 2 of test plan written.
 
