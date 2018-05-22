@@ -32,13 +32,15 @@
 **Verilog file/module header comment**
 ```verilog
 
-`include "common_defines.v"
-
- /**                                                                              
-  * ECE 412-413 Capstone Winter/Spring 2018                                       
-  * Team 32 Drone2 SOC                                                            
-  * Ethan Grinnell, Brett Creeley, Daniel Christiansen, Kirk Hooper, Zachary Clark-Williams
-  */                                                                                    
+/**
+ * ECE 412-413 Capstone Winter/Spring 2018
+ * Team 32 Drone2 SOC
+ * Ethan Grinnell, 
+ * Brett Creeley, 
+ * Daniel Christiansen, 
+ * Kirk Hooper, 
+ * Zachary Clark-Williams 
+ */                                                                                  
 
 /**
  * sample_module.v - description ...
@@ -58,6 +60,10 @@
  * @address: address to retrieve the data from
  * @read_write: whether or not this is a read (1'b0) or a write (1'b1)
  */
+
+`timescale 1ns / 1ns
+`include "common_defines.v"
+
 ```
 
 **Module declarations**
