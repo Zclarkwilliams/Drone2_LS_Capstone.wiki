@@ -68,13 +68,12 @@
 
 **Module declarations**
 ```verilog
-module sample_module 
-    #(parameter DATA_BIT_WIDTH = 32,
-      parameter ADDR_BIT_WIDTH = 32))
-     (output wire valid,
-      input wire [DATA_BIT_WIDTH-1:0] address,
-      input wire read_write,
-      inout reg [DATA_BIT_WIDTH-1:0] data);
+module sample_module #(parameter DATA_BIT_WIDTH = 32,
+                       parameter ADDR_BIT_WIDTH = 32)
+                      (output wire valid,
+                       input wire [DATA_BIT_WIDTH-1:0] address,
+                       input wire read_write,
+                       inout reg [DATA_BIT_WIDTH-1:0] data);
 ```
 **Module instantiations**
 ```verilog
