@@ -325,3 +325,26 @@
 * Continue with flight testing and documentation of test results (pics, graphs, videos etc.).
 * Write Bill of Materials.
 * Purchase new set of props.
+
+***Week of 5/28/2018***
+
+**Completed Tasks:**
+
+* Bill of materials started.
+* Stable flight achieved!
+* Continued with team flight testing.
+* Bought new set of props for the drone.
+* Approximately 3.5 Gb of testing videos, pictures and documentation has been posted to the team's Google Drive.
+* Capstone poster created and submitted to ECE department office for printing. 
+
+**Issues Encountered:**
+
+* New props were not compatible with the drone's motors. Doh.
+
+**Tasks to be completed:**
+
+* Continue with flight testing and documentation of test results (pics, graphs, videos etc.).
+* Further PID tuning.
+* Continue writing Bill of Materials.
+* Return props to store (ugh).
+* Will need to finalize project documentation soon.
