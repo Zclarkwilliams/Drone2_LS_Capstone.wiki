@@ -317,8 +317,8 @@
 **Issues Encountered:**
 
 * Encountering severe oscillations and drift (drone is yawing counter-clockwise) during flight testing,
-* this could be due to software issues in the angle controller or IMU driver. Drifting potentially caused
-* by hardware issue with the props. Recommend buying new props.
+  this could be due to software issues in the angle controller or IMU driver. Drifting potentially caused
+  by hardware issue with the props. Recommend buying new props.
 
 **Tasks to be completed:**
 
