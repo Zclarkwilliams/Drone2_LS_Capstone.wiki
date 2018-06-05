@@ -305,3 +305,23 @@
 * Continue with module testing and documentation of test results (pics, graphs, videos etc.).
 * Module integration of entire PID (angle controller, body frame controller, IMU etc.) so that flight testing can occur.
 * Write Bill of Materials
+
+***Week of 5/21/2018***
+
+**Completed Tasks:**
+
+* Project costs document written.
+* Continued module testing and actual flight testing. 
+* Uploaded testing results (pics, videos etc.) to the Google Drive.
+
+**Issues Encountered:**
+
+* Encountering severe oscillations and drift (drone is yawing counter-clockwise) during flight testing,
+* this could be due to software issues in the angle controller or IMU driver. Drifting potentially caused
+* by hardware issue with the props. Recommend buying new props.
+
+**Tasks to be completed:**
+
+* Continue with flight testing and documentation of test results (pics, graphs, videos etc.).
+* Write Bill of Materials.
+* Purchase new set of props.
