@@ -348,3 +348,5 @@
 * Continue writing Bill of Materials.
 * Return props to store (ugh).
 * Will need to finalize project documentation soon.
+
+***Week of 6/4/2018***
