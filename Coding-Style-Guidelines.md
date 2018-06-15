@@ -101,7 +101,8 @@ module top;
         ...
     end
     
-    /* This is a multiple line comment in case we have something
+    /** 
+     * This is a multiple line comment in case we have something
      * that could really use some explanation.
      */
     @always @(negedge reset) begin
