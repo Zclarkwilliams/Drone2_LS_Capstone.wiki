@@ -8,6 +8,7 @@
 #### Accelerometer, Gyroscope, and Magnometer Information <br>
 
 [Arduino Example](http://howtomechatronics.com/how-it-works/electrical-engineering/mems-accelerometer-gyrocope-magnetometer-arduino/) <br>
+[Altimeter - MPL3115A2](https://www.nxp.com/docs/en/data-sheet/MPL3115A2.pdf) <br>
 
 #### Interesting Hardware <br>
 
